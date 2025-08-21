@@ -14,8 +14,9 @@ class Tela3 extends StatelessWidget {
         body: Center(
         child: ElevatedButton(
         onPressed: () {
-      Navigator.pushNamed(context, '/Terceira');
+      Navigator.pushNamed(context, '/');
     },
+          child: const Text('Volta'),
     ),
     )
     );

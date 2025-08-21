@@ -1,4 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:rotas/tela1.dart';
+import 'package:rotas/tela2.dart';
+import 'package:rotas/tela3.dart';
 
 void main() {
   runApp(const MyApp());

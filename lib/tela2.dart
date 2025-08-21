@@ -14,7 +14,7 @@ class Tela2 extends StatelessWidget {
       body: Center(
         child: ElevatedButton(
           onPressed: () {
-    Navigator.pushNamed(context, '/Terceira');
+    Navigator.pushNamed(context, '/terceira');
     },
           child: const Text('Levar para Tela 3'),
         ),
